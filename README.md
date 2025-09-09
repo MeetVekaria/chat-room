@@ -90,7 +90,7 @@ classDiagram
     Room --> Message
     Server --> Session
     Client --> Message
-
+```
 
 # 🛠️ Build & Run - chatRoom
 
